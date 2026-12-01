@@ -1,0 +1,108 @@
+
+<div class="summary-card">
+
+  <div class="users">
+    <p>Total Users</p>
+    <p class="number">{{ users.length }}</p>
+  </div>
+
+  <div class="products">
+    <p>Total Products</p>
+    <p class="number">{{ totalProducts }}</p>
+  </div>
+
+  <div class="orders">
+    <p>Total Orders</p>
+    <p class="number">{{ orders.length }}</p>
+  </div>
+
+  <div class="revenue">
+    <p>Total Revenue</p>
+    <p class="number">
+      {{ totalRevenue | number:'1.2-2' }} ₹
+    </p>
+  </div>
+
+</div>
+
+<section class="recent-order">
+  <h2>Recent Order</h2>
+
+  <div>
+    <input
+      type="text"
+      class="search-bar"
+      placeholder="Search by order ID"
+      [(ngModel)]="searchOrderId"
+      (ngModelChange)="currentpage = 1"
+    >
+  </div>
+
+  <table class="order-table">
+    <thead>
+      <tr>
+        <th class="table-heading">Order ID</th>
+        <th class="table-heading">Customer</th>
+        <th class="table-heading">Email</th>
+        <th class="table-heading">Product</th>
+        <th class="table-heading">Amount</th>
+        <th class="table-heading">Status</th>
+        <th class="table-heading">Date</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      @for (order of peginatedData; track order.id) {
+        <tr class="table-data">
+          <td>{{ order.orderId }}</td>
+          <td>{{ order.customer }}</td>
+          <td>{{ order.email }}</td>
+          <td>{{ order.product }}</td>
+          <td>{{ order.amount | number:'1.2-2' }} ₹</td>
+          <td>{{ order.status }}</td>
+          <td>{{ order.date }}</td>
+        </tr>
+      }
+
+      @if (filteredData.length === 0) {
+        <tr>
+          <td colspan="7">No orders found.</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+
+  <div class="pagination">
+
+    <div class="pagination-info">
+      <span class="record-label">Showing</span>
+
+      <span class="record-range">
+        {{ filteredData.length ? startIndex + 1 : 0 }}–{{ endIndex }}
+      </span>
+
+      <span class="record-label">of</span>
+
+      <span class="record-total">
+        {{ filteredData.length }} records
+      </span>
+    </div>
+
+    <div class="pagination-control">
+      <button
+        (click)="previousPage()"
+        [disabled]="currentpage === 1"
+      >
+        Previous
+      </button>
+
+      <button
+        (click)="nextPage()"
+        [disabled]="currentpage >= totalPages"
+      >
+        Next
+      </button>
+    </div>
+
+  </div>
+</section>

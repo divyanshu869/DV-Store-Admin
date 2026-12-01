@@ -1,0 +1,189 @@
+#all-content{
+    width: 100%;
+    padding: 25px;
+    box-sizing: border-box;
+    background-color: #f4f7fb;
+    min-height: 100vh;
+}
+
+#main-heading{
+    margin-bottom: 25px;
+    color: #1e293b;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+#main-heading p {
+    font-size: 14px;
+    color: #64748b;
+    margin-top: 6px;
+}
+
+#product-details{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+#product-details > div{
+   flex: 1;
+   /* background-color: white; */
+   padding: 20px;
+   border-radius: 12px;
+   
+}
+
+#product-details h3 {
+    font-size: 14px;
+    font-weight: 500;
+    color: #64728b;
+    margin: 0 0 12px 0;
+}
+
+#product-details span{
+    display: block;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+#stockin{
+    background-color: #e5f6ec;
+}
+
+#product{
+    background-color: #e8f0ff;
+}
+
+#stockout{
+    background-color: #fff1de;
+}
+
+#lowstock{
+    background-color: #EDE9FE;
+}
+
+.search {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+#search-section{
+    width: 350px;
+    padding: 12px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+#category{
+    width: 150px;
+    padding: 12px 15px;
+    border-radius: 9px;
+    font-size: 14px;
+    background-color: white;
+    height: 46px;
+    border: 1px solid #cbd5e1;
+}
+
+.wrapper{
+    width: 100%;
+    overflow-x: auto;
+    background-color: white;
+
+}
+
+#full-table{
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    min-width: 650px;
+}
+
+#table-heading th{
+    padding: 14px 16px;
+    background-color: #E2E8F0;
+    color: #1e293b;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* RESPONSIVE: Tablet */
+@media (max-width: 900px) {
+    #all-content {
+        padding: 20px;
+    }
+
+    #product-details {
+        gap: 16px;
+    }
+
+    #product-details > div {
+        flex: 1 1 calc(50% - 16px);
+    }
+
+    .search {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+
+    #search-section {
+        width: 280px;
+    }
+}
+
+/* RESPONSIVE: Mobile */
+@media (max-width: 600px) {
+    #all-content {
+        padding: 14px;
+    }
+
+    #main-heading {
+        font-size: 23px;
+        margin-bottom: 20px;
+    }
+
+    #product-details {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    #product-details > div {
+        flex: 1 1 100%;
+        padding: 16px;
+    }
+
+    #product-details span {
+        font-size: 24px;
+    }
+
+    .search {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    #search-section {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #category {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Table scroll parent ke andar rahegi */
+    .wrapper {
+        overflow-x: auto;
+    }
+
+    #full-table {
+        min-width: 650px;
+    }
+}

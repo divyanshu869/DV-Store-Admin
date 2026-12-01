@@ -1,0 +1,50 @@
+
+@if (router.url !== '/login') {
+  <div class="dashboard-layout">
+
+    <aside class="sidebar" [class.closed]="!isSiderOpen">
+
+      <div class="logo">
+        <h2>DV Store Admin</h2>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a routerLink="/" class="menu-item">Dashboard</a>
+        <a routerLink="/product" class="menu-item">Products</a>
+        <a routerLink="/orders" class="menu-item">Orders</a>
+        <a routerLink="/setting" class="menu-item">Settings</a>
+        <a routerLink="/my-profile" class="menu-item">My Profile</a>
+       
+      </nav>
+
+    </aside>
+
+    <main class="main-area">
+
+      <header class="top-navbar">
+
+        <button class="menu-toggle" (click)="toggleSidebar()">
+          ☰
+        </button>
+
+        <div class="page-title">
+          Dashboard
+        </div>
+
+        <div class="profile-section">
+          <span class="welcome-text">Welcome, Admin</span>
+          <div class="profile-avatar">D</div>
+        </div>
+
+      </header>
+
+      <div class="page-content">
+        <router-outlet></router-outlet>
+      </div>
+
+    </main>
+
+  </div>
+} @else {
+  <router-outlet></router-outlet>
+}

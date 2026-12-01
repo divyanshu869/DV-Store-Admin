@@ -1,0 +1,71 @@
+<div id="all-ui">
+    <div id="main-heading">
+        <h1>Settings</h1>
+        <p>manage your store prefrence</p>
+    </div>
+
+    <div id="cards">
+        <div id="profile" routerLink="/my-profile">
+            <h2>Profile</h2>
+            <p>personal details</p>
+        </div>
+        <div id="store">
+            <h2>Store</h2>
+            <p>store information</p>
+        </div>
+        <div id="notification">
+            <h2>Notification</h2>
+            <p>alert prefrences</p>
+        </div>
+        <div id="security">
+            <h2>Security</h2>
+            <p>password & access</p>
+        </div>
+    </div>
+      
+       <div id="store-updation">
+       
+        <div id="store-information">
+            <h2>Store information</h2>
+            <p>update your store details</p>
+        </div>
+
+        <div id="store-details">
+            <div>
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="enter your full name" [(ngModel)]="fullName">
+            </div>
+            <div>
+                <label for="store" > store name</label>
+                <input type="text" id="storename" placeholder="enter your store name" [(ngModel)]="storeName">
+            </div>
+            <div>
+                <label for="email" >Email Address</label>
+                <input type="email" id="email" placeholder="enter your email address" [(ngModel)]="email">
+            </div>
+            <div>
+                <label for="number" >Phone Number</label>
+                <input type="tel" id="number" placeholder="enter your phone number" [(ngModel)]="phoneNumber">
+            </div>
+            <div>
+                <label for="address" >Store Address</label>
+                <textarea name="address" id="address" placeholder="enter your address" [(ngModel)]="address"></textarea>
+            </div>
+            <div>
+                <label for="" >Currency</label>
+                <select name="currency" id="currency" [(ngModel)]="currency">
+                    <option value="INR">INR</option>
+                    <option value="USD">USD</option>
+                    <option value="EUR">EUR</option>
+                </select>
+            </div>
+            <div>
+            </div>
+            <div>
+                <button id="save-button" (click)="saveChanges()">Save Changes</button>
+            </div>
+
+            <button id="signout-button" (click)="signout()">Sign Out</button>
+        </div>
+        </div>
+</div>

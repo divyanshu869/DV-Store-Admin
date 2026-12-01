@@ -1,0 +1,105 @@
+
+{
+  "orders": [
+    {
+      "id": 1,
+      "orderId": "ORD001",
+      "customer": "Rahul Sharma",
+      "email": "rahul@example.com",
+      "products": ["Wireless Mouse", "Keyboard"],
+      "amount": 2499,
+      "status": "Pending",
+      "date": "2026-10-18"
+    },
+    {
+      "id": 2,
+      "orderId": "ORD002",
+      "customer": "Priya Verma",
+      "email": "priya@example.com",
+      "products": ["Headphones"],
+      "amount": 1599,
+      "status": "Success",
+      "date": "2026-10-17"
+    },
+    {
+      "id": 3,
+      "orderId": "ORD003",
+      "customer": "Aman Singh",
+      "email": "aman@example.com",
+      "products": ["Smart Watch"],
+      "amount": 3999,
+      "status": "Failed",
+      "date": "2026-10-16"
+    },
+    {
+      "id": 4,
+      "orderId": "ORD004",
+      "customer": "Neha Gupta",
+      "email": "neha@example.com",
+      "products": ["USB Cable"],
+      "amount": 499,
+      "status": "Pending",
+      "date": "2026-10-15"
+    },
+    {
+      "id": 5,
+      "orderId": "ORD005",
+      "customer": "Arjun Kumar",
+      "email": "arjun@example.com",
+      "products": ["Laptop Stand"],
+      "amount": 1299,
+      "status": "Success",
+      "date": "2026-10-14"
+    },
+    {
+      "id": 6,
+      "orderId": "ORD006",
+      "customer": "Simran Kaur",
+      "email": "simran@example.com",
+      "products": ["Bluetooth Speaker"],
+      "amount": 2199,
+      "status": "Failed",
+      "date": "2026-10-13"
+    },
+    {
+      "id": 7,
+      "orderId": "ORD007",
+      "customer": "Rohit Mehta",
+      "email": "rohit@example.com",
+      "products": ["Power Bank"],
+      "amount": 1799,
+      "status": "Pending",
+      "date": "2026-10-12"
+    },
+    {
+      "id": 8,
+      "orderId": "ORD008",
+      "customer": "Anjali Jain",
+      "email": "anjali@example.com",
+      "products": ["Keyboard"],
+      "amount": 999,
+      "status": "Success",
+      "date": "2026-10-11"
+    },
+    {
+      "id": 9,
+      "orderId": "ORD009",
+      "customer": "Vikas Yadav",
+      "email": "vikas@example.com",
+      "products": ["Mouse Pad"],
+      "amount": 299,
+      "status": "Pending",
+      "date": "2026-10-10"
+    },
+    {
+      "id": 10,
+      "orderId": "ORD010",
+      "customer": "Pooja Mishra",
+      "email": "pooja@example.com",
+      "products": ["Webcam"],
+      "amount": 2899,
+      "status": "Success",
+      "date": "2026-10-09"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+<div id="all-content">
+    <div id="main-heading">
+        <h2>Products</h2>
+        <p>manage and view your store products</p>
+    </div>
+
+    <div id="product-details">
+        <div id="product">
+            <h3>total products</h3>
+            <span>{{totalProducts}}</span>
+        </div>
+        <div id="stockin">
+           <h3>in stock</h3>
+           <span>{{inStock}}</span>
+        </div>
+        <div id="stockout">
+            <h3>out of stock</h3>
+            <span>{{outOfStock}}</span>
+        </div>
+        <div id="lowstock">
+            <h3>low stock</h3>
+            <span>{{lowStock}}</span>
+        </div>
+    </div>
+
+    <div class="search">
+        
+            <input type="text"
+        placeholder="search product by name or id"
+        id="search-section"
+        [(ngModel)] = "searchText"
+        >
+
+        <div>
+            <label for="category">
+                <select name="category" id="category" [(ngModel)] = "selectedCategory">
+                    <!-- <option value="">category</option> -->
+                    <option value="all">all category</option>
+                    <option value="beauty">beauty</option>
+                    <option value="sports">sports</option>
+                    <option value="shoes">shoes</option>
+                </select>
+            </label>
+        </div>
+        
+    </div>
+
+    <div class="wrapper">
+         <table id="full-table">
+            <thead>
+                <tr id="table-heading">
+                    <th>Product id</th>
+                    <th>Product name</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Stock</th>
+                    <th>Status</th>
+                </tr>
+            </thead> 
+
+            <tbody>
+                 @for (product of filteredProducts; track product.id) {
+                    <tr id="table-data">
+                        <td>{{product.id}}</td>
+                        <td>{{product.title}}</td>
+                        <td>{{product.category}}</td>
+                        <td>{{product.price}}</td>
+                        <td>{{product.stock}}</td>
+                        <td>
+                        @if (product.stock >10) {
+                            in stock
+                        }
+                        @else if (product.stock <=10) {
+                            low stock
+                        }
+                        @else {
+                            out of stock
+                        }
+                        </td>
+
+                   </tr>
+                        
+                }
+                
+            </tbody>
+         </table>
+    </div>
+</div>

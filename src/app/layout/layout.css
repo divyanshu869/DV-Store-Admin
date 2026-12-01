@@ -1,0 +1,182 @@
+
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.sidebar {
+    width: 200px;
+    background-color: #1E293B;
+    color: white;
+    padding: 20px;
+    height: 100vh;
+    flex-shrink: 0;
+    overflow-y: auto;
+    box-sizing: border-box;
+    border-radius: 8px;
+    transition: width 0.3s ease, padding 0.3s ease;
+}
+
+.logo {
+    color: white;
+    margin-bottom: 35px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.sidebar-menu {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.menu-item {
+    text-decoration: none;
+    padding: 12px;
+    color: lightgrey;
+}
+
+.menu-item.active {
+    background-color: #315BEA;
+    color: white;
+    border-radius: 8px;
+}
+
+.main-area {
+    flex: 1;
+    background-color: #F1F5F9;
+    min-width: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.page-content {
+    flex: 1;
+    min-height: 0;
+    min-width: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.top-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    background-color: white;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.page-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #1E293B;
+}
+
+.profile-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.welcome-text {
+    font-size: 14px;
+    font-weight: 500;
+    color: #475569;
+    margin: 0;
+}
+
+.profile-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #315BEA;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+
+.sidebar.closed {
+    width: 0;
+    padding-left: 0;
+    padding-right: 0;
+    overflow: hidden;
+    border: none;
+}
+
+
+@media(max-width:900px){
+    .sidebar {
+        width: 180px;
+        padding: 16px;
+    }
+
+    .logo{
+        font-size: 20px;
+        margin-bottom: 25px;
+    }
+
+    .sidebar-menu{
+        font-size: 16px;
+    }
+
+    .menu-item{
+        padding: 10px;
+    }
+
+    .top-navbar{
+        padding: 16px 20px;
+    }
+    .page-title{
+        font-size: 21px;
+    }
+}
+
+@media(max-width: 600px){
+    .sidebar{
+        width: 150px;
+        padding: 12px;
+    }
+
+    .logo{
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+    .sidebar-menu{
+        font-size: 14px;
+        gap: 8px;
+    }
+
+    .menu-item{
+        padding: 9px 6px;
+    }
+
+    .top-navbar {
+        padding: 12px 14px;
+        gap: 10px;
+    }
+
+    .page-title {
+        font-size: 18px;
+    }
+
+    .welcome-text {
+        font-size: 12px;
+    }
+
+    .profile-section {
+        gap: 8px;
+    }
+
+    .profile-avatar {
+        width: 30px;
+        height: 30px;
+    }
+}

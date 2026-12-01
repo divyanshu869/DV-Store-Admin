@@ -1,0 +1,65 @@
+
+@if (order) {
+  <div class="modal-overlay" (click)="closePopup()">
+
+    <div class="modal-box" (click)="$event.stopPropagation()">
+
+      <div class="modal-header">
+        <div>
+          <h2>Order Details</h2>
+          <p>View complete order information</p>
+        </div>
+
+        <button class="close-btn" (click)="closePopup()">×</button>
+      </div>
+
+      <div class="order-info">
+
+        <div class="detail-item">
+          <span>Order ID</span>
+          <strong>#{{ order.orderId }}</strong>
+        </div>
+
+        <div class="detail-item">
+          <span>Customer Name</span>
+          <strong>{{ order.customerName }}</strong>
+        </div>
+
+        <div class="detail-item">
+          <span>Order Date</span>
+          <strong>{{ order.date }}</strong>
+        </div>
+
+        <div class="detail-item">
+          <span>Total Amount</span>
+          <strong>₹{{ order.amount.toLocaleString('en-IN') }}</strong>
+        </div>
+
+        <div class="detail-item">
+          <span>Order Status</span>
+
+          <span
+            class="status-badge"
+            [ngClass]="{
+              'status-success': order.status === 'Delivered',
+              'status-pending': order.status === 'Pending',
+              'status-failed': order.status === 'Failed'
+            }"
+          >
+            {{ order.status }}
+          </span>
+
+        </div>
+
+      </div>
+
+      <div class="modal-footer">
+        <button class="close-footer-btn" (click)="closePopup()">
+          Close
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+}

@@ -1,0 +1,204 @@
+#all-ui {
+    padding: 30px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#main-heading{
+    margin-bottom: 25px;
+}
+
+#main-heading h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+#main-heading p {
+    font-size: 14px;
+    color: #64748B;
+    margin: 6px;
+}
+
+#cards{
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+    background-color: #ffffff;
+    justify-content: start;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+ #profile,#notification, #store, #security { 
+    
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #E8EDF5;
+    cursor: pointer;
+    transition: 0.2s ease;
+    color: #1e293b;
+}
+
+#profile{
+    background-color: 	#EFF6FF;
+}
+
+#store{
+    background-color: #ECFDF5;
+}
+
+#notification{
+    background-color:#FFFBEB;
+}
+
+#security{
+    background-color: #F5F3FF;
+}
+
+#cards h2 {
+    font-size: 18px;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+#cards p {
+    font-size: 13px;
+    color: #475569;
+    margin: 0;
+}
+
+#store-updation{
+    background-color: white;
+    width: 100%;
+    padding: 28px;
+    border-radius: 14px;
+    margin-top: 30px;
+    border: 1px solid #e2e8f0;
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+#store-details{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 24px;
+    row-gap: 20px;
+}
+
+#store-information h2 {
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+#store-information p{
+    font-size: 14px;
+    color: #475569;
+}
+
+#store-details label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #1e293b;
+    display: block;
+}
+
+#store-details input,#store-details textarea, #store-details select {
+    width: 100%;
+    height: 42px;
+    padding: 10px 14px;
+    border: 1px solid #cbd5e1;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+#address {
+    height: 85px;
+}
+
+#save-button{
+    height: 44px;
+    padding: 0 24px;
+    border-radius: 8px;
+    background-color: #315bea;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+@media (max-width: 900px) {
+    #all-ui {
+        padding: 20px;
+    }
+
+    #cards {
+        gap: 16px;
+    }
+
+    #store-updation {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 600px) {
+    #all-ui {
+        padding: 14px;
+    }
+
+    #main-heading h1 {
+        font-size: 23px;
+    }
+
+    #cards {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    #cards h2 {
+        font-size: 16px;
+    }
+
+    #store-updation {
+        padding: 16px;
+        margin-top: 20px;
+    }
+
+    #store-details {
+        grid-template-columns: 1fr;
+        row-gap: 16px;
+    }
+
+    #store-information h2 {
+        font-size: 19px;
+    }
+
+    #save-button {
+        width: 100%;
+    }
+}
+
+#signout-button {
+    background-color: #DC2626;
+    color: #FFFFFF;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s ease;
+}
+
+#signout-button:hover {
+    background-color: #B91C1C;
+    transform: translateY(-2px);
+}
+
+#signout-button:active {
+    transform: scale(0.97);
+}

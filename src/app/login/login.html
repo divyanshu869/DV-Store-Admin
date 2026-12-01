@@ -1,0 +1,77 @@
+
+<div id="main-container">
+    <div id="login-card">
+
+        @if(isLogin) {
+            <h2>Welcome Back</h2>
+        }
+
+        <div id="input-field">
+
+            @if(isLogin) {
+                <input
+                    type="email"
+                    placeholder="enter your email"
+                    [(ngModel)]="email"
+                >
+
+                <input
+                    type="password"
+                    placeholder="enter your password"
+                    [(ngModel)]="password"
+                >
+
+                <button id="login-button" (click)="loginUser()">
+                    login
+                </button>
+
+                <button (click)="isLogin = false; message = ''">
+                    don't have an account? sign up
+                </button>
+            }
+
+            @else {
+                <div>
+                    <h2>create account</h2>
+
+                    <div id="signup-input">
+                        <input
+                            type="text"
+                            placeholder="enter your full name"
+                            [(ngModel)]="fullName"
+                        >
+
+                        <input
+                            type="email"
+                            placeholder="enter your email"
+                            [(ngModel)]="signUpEmail"
+                        >
+
+                        <input
+                            type="password"
+                            placeholder="enter your password"
+                            [(ngModel)]="signUpPassword"
+                        >
+
+                        <input
+                            type="password"
+                            placeholder="confirm password"
+                            [(ngModel)]="confirmPassword"
+                        >
+                    </div>
+
+                    <button id="create-button" (click)="signUpUser()">
+                        create account
+                    </button>
+
+                    <button (click)="isLogin = true; message = ''">
+                        already have an account? login
+                    </button>
+                </div>
+            }
+
+        </div>
+    </div>
+
+    <p>{{message}}</p>
+</div>

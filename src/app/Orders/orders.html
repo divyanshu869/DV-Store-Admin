@@ -1,0 +1,66 @@
+
+<div class="all-content">
+    <h1 class="heading">Orders</h1>
+    <p class="heading-subtitle">Manage and track all customer orders</p>
+
+    <input
+        type="text"
+        placeholder="search order"
+        class="search-order"
+        [(ngModel)]="searchOrderID"
+    >
+
+    <div class="wrapper">
+        <table class="table">
+            <thead>
+                <tr class="table-heading">
+                    <th>Order ID</th>
+                    <th>Customer Name</th>
+                    <th>Date</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @for (order of filteredData; track order.orderId) {
+                    <tr class="table-column">
+                        <td>{{ order.orderId }}</td>
+                        <td>{{ order.customerName }}</td>
+                        <td>{{ order.date }}</td>
+                        <td>{{ order.amount.toLocaleString('en-IN') }}</td>
+
+                        <td>
+                            <span
+                                class="status-badge"
+                                [ngClass]="{
+                                    'status-failed': order.status === 'Failed',
+                                    'status-success': order.status === 'Delivered',
+                                    'status-pending': order.status === 'Pending'
+                                }"
+                            >
+                                {{ order.status }}
+                            </span>
+                        </td>
+
+                        <td>
+                            <button
+                                class="view-btn"
+                                (click)="openView(order)"
+                            >
+                                View
+                            </button>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <app-order-details
+        [order]="selectedOrder"
+        (close)="closeOrderDetails()"
+    ></app-order-details>
+
+</div>
