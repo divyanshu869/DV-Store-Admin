@@ -1,0 +1,5 @@
+[build]
+  command = "npm run build"
+  # Angular's application builder writes static assets to <outputPath>/browser.
+  # The Netlify Angular runtime requires the publish directory to point there.
+  publish = "dist/admin-dashboard/browser"
