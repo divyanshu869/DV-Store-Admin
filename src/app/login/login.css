@@ -8,7 +8,7 @@
 #main-container {
     min-height: 100vh;
     width: 100%;
-    background: #F4F7FB;
+    background: linear-gradient(135deg, #111827 0%, #1e293b 55%, #312e81 100%);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -20,43 +20,25 @@
     width: 100%;
     max-width: 420px;
     background: #ffffff;
-    padding: 35px;
-    border-radius: 16px;
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    padding: 40px 35px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 18px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
 }
 
 #login-card h2 {
     text-align: center;
-    font-size: 26px;
+    font-size: 28px;
     font-weight: 700;
-    color: #1e293b;
-    margin-bottom: 25px;
+    color: #172554;
+    margin-bottom: 30px;
+    letter-spacing: -0.5px;
 }
 
 #input-field {
     display: flex;
     flex-direction: column;
-    gap: 16px;
-}
-
-#input-field input {
-    width: 100%;
-    padding: 13px 15px;
-    border: 1px solid #CBD5E1;
-    border-radius: 8px;
-    outline: none;
-    font-size: 14px;
-    color: #1e293b;
-    transition: 0.2s ease;
-}
-
-#input-field input:focus {
-    border-color: #315BEA;
-    box-shadow: 0 0 0 3px rgba(49, 91, 234, 0.12);
-}
-
-#input-field input::placeholder {
-    color: #94A3B8;
+    gap: 18px;
 }
 
 #signup-input {
@@ -65,50 +47,93 @@
     gap: 16px;
 }
 
+#input-field input,
+#signup-input input {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #dbe1eb;
+    border-radius: 9px;
+    outline: none;
+    font-size: 14px;
+    color: #1e293b;
+    background-color: #f8fafc;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+#input-field input:focus,
+#signup-input input:focus {
+    border-color: #6366f1;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.10);
+}
+
+#input-field input::placeholder,
+#signup-input input::placeholder {
+    color: #94a3b8;
+}
+
 #login-button,
 #create-button {
     width: 100%;
-    padding: 13px;
-    background: #315BEA;
-    color: white;
+    padding: 14px;
+    margin-top: 5px;
+    background: linear-gradient(135deg, #4f46e5, #4338ca);
+    color: #ffffff;
     border: none;
-    border-radius: 8px;
+    border-radius: 9px;
     font-size: 15px;
     font-weight: 600;
+    letter-spacing: 0.2px;
     cursor: pointer;
-    transition: 0.2s ease;
+    transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 #login-button:hover,
 #create-button:hover {
-    background: #2448C7;
+    background: linear-gradient(135deg, #4338ca, #3730a3);
+    box-shadow: 0 6px 15px rgba(79, 70, 229, 0.25);
+    transform: translateY(-2px);
+}
+
+#login-button:active,
+#create-button:active {
+    transform: scale(0.98);
 }
 
 #input-field button:not(#login-button):not(#create-button) {
+    align-self: flex-end;
     background: transparent;
-    color: #315BEA;
+    color: #4f46e5;
     border: none;
     font-size: 13px;
+    font-weight: 600;
     cursor: pointer;
 }
 
 #input-field button:not(#login-button):not(#create-button):hover {
+    color: #312e81;
     text-decoration: underline;
 }
 
 #main-container p {
-    margin-top: 18px;
+    margin-top: 22px;
     font-size: 14px;
-    color: #64748B;
+    color: #64748b;
     text-align: center;
 }
 
 @media (max-width: 480px) {
+    #main-container {
+        padding: 16px;
+    }
+
     #login-card {
-        padding: 25px 20px;
+        padding: 30px 22px;
+        border-radius: 14px;
     }
 
     #login-card h2 {
-        font-size: 23px;
+        font-size: 24px;
+        margin-bottom: 25px;
     }
 }
